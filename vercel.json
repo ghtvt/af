@@ -1,6 +1,6 @@
 {
     "version": 2,
     "routes": [
-      {"src": "/(.*)","dest": "https://mursor.ottiptv.cc"}
+      {"src": "/(.*)","dest": "https://www.goodiptv.club"}
     ]
 }
